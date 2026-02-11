@@ -1,0 +1,25 @@
+{
+  "name": "traderx-proxy",
+  "version": "1.0.0",
+  "description": "Local CORS proxy for TRADERX trading terminal",
+  "type": "module",
+  "bin": {
+    "traderx-proxy": "./dist/server.js"
+  },
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.2",
+    "@types/cors": "^2.8.17",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3"
+  }
+}
